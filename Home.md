@@ -1,8 +1,18 @@
-Welcome to the RLBotJavaExample wiki!
+### About
+
+The RLBot framework helps people create bots for use in Rocket League's offline modes, just for fun. It provides values from the game like car and ball position, and carries back button presses. RLBot works for up to 10 bots.
+
+- [Main website](http://www.rlbot.org/)
+- [Framework development on github](https://github.com/RLBot/RLBot)
+- [Central wiki with general info](https://github.com/RLBot/RLBot/wiki)
 
 ### Development Environment
 
 [IntelliJ](https://www.jetbrains.com/idea/) is the recommended code editor. See [[IntelliJ-Setup]] for instructions on setting up the project.
+
+### Community
+- [Discord server](https://discord.gg/q9pbsWz)
+- [Subreddit](https://www.reddit.com/r/RocketLeagueBots/)
 
 ### Tournament Submissions
 
