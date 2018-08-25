@@ -17,3 +17,5 @@ get the combined location and status information for boost pads (location and st
 
 Feel free to modify this file if you want, it's just there to get you started and not part of the framework.
 
+## Dropshot Data
+See the central wiki here: https://github.com/RLBot/RLBot/wiki/Dropshot
