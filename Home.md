@@ -11,6 +11,8 @@ The RLBot framework helps people create bots for use in Rocket League's offline 
 ### Documentation
 
  - [Input and output data](https://github.com/RLBot/RLBotJavaExample/wiki/Input-and-Output-Data)
+ - [Accessing ball path predictions](https://github.com/RLBot/RLBotJavaExample/wiki/Ball-Path-Prediction)
+ - [Manipulating game state](https://github.com/RLBot/RLBotJavaExample/wiki/Manipulating-Game-State)
  - [Central wiki with info that's not Java-specific](https://github.com/RLBot/RLBot/wiki)
 
 ### Community
