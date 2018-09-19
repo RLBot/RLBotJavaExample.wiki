@@ -1,5 +1,3 @@
-# Feature is not released yet, this document is a preview!
-
 ## Overview
 
 For a general description of the feature and its possibilities, please see https://github.com/RLBot/RLBot/wiki/Manipulating-Game-State
