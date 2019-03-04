@@ -5,3 +5,5 @@ The zip will have all your compiled java code and any additional dependencies th
 You can find the zip in the build/distributions folder. Extract it somewhere and look in the bin folder for a batch file. It should work identically to run-bot.bat. 
 
 It would be smart to test your zip before you submit to the tournament. If you modify your rlbot.cfg to point to the bot config in your extracted zip folder, and run the java part of your bot from the batch file in the extracted zip's bin folder, that should be an adequate test.
+
+Also, please follow https://github.com/RLBot/RLBotJavaExample/wiki/Auto-Launching-Java to make it even easier to run your bot and become eligible for the https://github.com/RLBot/RLBot/wiki/RLBot-Pack!
