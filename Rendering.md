@@ -45,5 +45,5 @@ private void draw(){
 ```
 First you create your `NamedRenderer` with a unique name. Then you have to start a new packet and after that you can safely do up to 100 drawing operations. If you exceed 100 you run into the same problems as the normal renderer. That's where the second group comes in and shines, because now you are able to do 200 drawing operations at the same time without breaking the game completely.
 
-But this method of rendering can still be dangerous if used to much. For exmaple:
+But this method of rendering can still be dangerous if used too much. For exmaple:
 ![This is what you do not want to do in RocketLeague](https://i.ibb.co/3pnLckV/20190907114044-1.jpg][img]https://i.ibb.co/3pnLckV/20190907114044-1.jpg)
