@@ -1,3 +1,7 @@
+### Enabling/disabling of rendering
+
+When installing the RLBotGUI, rendering will be disabled by default. You can turn it on by clicking 'Extra' and ticking 'Enable Rendering' in the GUI. However, rendering can also be enabled or disabled any time using the `page up` and `page down` keys, respectively. So if your rendering isn't appearing, make sure to press `page up` before panicking.
+
 ### Good to Know
 Rendering in Java is a useful tool to draw information about your bot directly in RocketLeague, such as drawing the predicted ball path or the speed of your car.
 The Renderer in Java comes in two different versions. 
