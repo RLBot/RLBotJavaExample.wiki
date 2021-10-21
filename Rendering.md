@@ -29,22 +29,22 @@ For rendering large amounts of data on the screen you want to use a `NamedRender
 ```java
 private void draw(){
      //Create a new rendering group
-     NamedRenderer namedRenderer = new NamedRenderer("Group1");
-     namedRenderer.startPacket();
+     NamedRenderer namedRenderer1 = new NamedRenderer("Group1");
+     namedRenderer1.startPacket();
      //Render first part of data up to 100 drawing operations work safe
-     r.drawRectangle3d(Color.white,new Vector3(0,0,0),10,10,true);
-     r.drawRectangle3d(Color.white,new Vector3(0,0,100),10,10,true);
-     r.drawRectangle3d(Color.white,new Vector3(0,0,200),10,10,true);
+     namedRenderer1.drawRectangle3d(Color.white,new Vector3(0,0,0),10,10,true);
+     namedRenderer1.drawRectangle3d(Color.white,new Vector3(0,0,100),10,10,true);
+     namedRenderer1.drawRectangle3d(Color.white,new Vector3(0,0,200),10,10,true);
      //mark the end of your rendering part and send your drawing to RocketLeague
-     namedRenderer.finishAndSend();
+     namedRenderer1.finishAndSend();
 
      //Create a second rendering group
-     NamedRenderer namedRenderer = new NamedRenderer("Group2");
-     namedRenderer.startPacket();
-     r.drawRectangle3d(Color.red,new Vector3(0,10,0),10,10,true);
-     r.drawRectangle3d(Color.red,new Vector3(0,10,100),10,10,true);
-     r.drawRectangle3d(Color.red,new Vector3(0,10,200),10,10,true);
-     namedRenderer.finishAndSend();
+     NamedRenderer namedRenderer2 = new NamedRenderer("Group2");
+     namedRenderer2.startPacket();
+     namedRenderer2.drawRectangle3d(Color.red,new Vector3(0,10,0),10,10,true);
+     namedRenderer2.drawRectangle3d(Color.red,new Vector3(0,10,100),10,10,true);
+     namedRenderer2.drawRectangle3d(Color.red,new Vector3(0,10,200),10,10,true);
+     namedRenderer2.finishAndSend();
 }
 ```
 First you create your `NamedRenderer` with a unique name. Then you have to start a new packet and after that you can safely do up to 100 drawing operations. If you exceed 100 you run into the same problems as the normal renderer. That's where the second group comes in and shines, because now you are able to do 200 drawing operations at the same time without breaking the game completely.
